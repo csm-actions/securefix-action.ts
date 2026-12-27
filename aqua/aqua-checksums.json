@@ -1,28 +1,28 @@
 {
   "checksums": [
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.8/deno-aarch64-apple-darwin.zip",
-      "checksum": "9F0BF660393DA2EAFF044CDC7444CB08C73F235849B61D224D825A194CE7C98E",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-apple-darwin.zip",
+      "checksum": "CA251CC3A3E5372D6E3E45FE897F618B85B810996D23397D5C07C2581E7D0B85",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.8/deno-aarch64-unknown-linux-gnu.zip",
-      "checksum": "D49596C20B9788CF8F5D8DDF644103D4BDE56ED239753F0BDB92BA9361D51905",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-aarch64-unknown-linux-gnu.zip",
+      "checksum": "1BD35139F9C0834E9B79D251584109CBE645954262F6378DE313DAE527D98E2C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.8/deno-x86_64-apple-darwin.zip",
-      "checksum": "4B2F5EDD2639B7470F034238B321D7002D8DFB4726D8558F52C17AFAC370EB2C",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-apple-darwin.zip",
+      "checksum": "23CF3F22B41BED39EB3B417F75420125241A6813F82D2E13C582B3D7DA54F26C",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
-      "checksum": "CBA84B26E0DF5AE7F74FC66B86A95B866872A86292EBD84FA1E959927EDD93BF",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-pc-windows-msvc.zip",
+      "checksum": "A450F28DE01BCAD49005EB4A1963883E871C19A0A1F642292882E5D079F3482D",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/denoland/deno/v2.9.8/deno-x86_64-unknown-linux-gnu.zip",
-      "checksum": "E890975BC2549807BBCC0B584FFAFDA72CC7C93349DD99C80483DD784F6C4609",
+      "id": "github_release/github.com/denoland/deno/v2.9.10/deno-x86_64-unknown-linux-gnu.zip",
+      "checksum": "8CE63C0F2940D01C56D01C24669876398F2308ACE98791F0648E882E09CB2B63",
       "algorithm": "sha256"
     },
     {
